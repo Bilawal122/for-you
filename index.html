@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You</title>
+    <meta name="theme-color" content="#faf3e8">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Subtle ambient petals -->
+    <canvas id="petal-overlay" aria-hidden="true"></canvas>
+
+    <!-- SECTION 1: Hand-drawn rose -->
+    <section class="drawing-section" id="drawing">
+        <canvas id="flower-drawing" aria-label="A rose being drawn stroke by stroke"></canvas>
+        <p class="drawing-caption">for you</p>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider reveal">
+        <span class="divider-line"></span>
+        <span class="divider-dot"></span>
+        <span class="divider-line"></span>
+    </div>
+
+    <!-- SECTION 2: Letter -->
+    <section class="letter-section" id="letter">
+        <div class="letter-paper reveal">
+
+            <!-- Flower stickers — glued around the edges like real stickers -->
+            <img src="assets/rose_hero.png"        class="sticker sticker--top-left"    alt="" aria-hidden="true">
+            <img src="assets/peony_blush.png"      class="sticker sticker--top-right"   alt="" aria-hidden="true">
+            <img src="assets/leaf_sage.png"        class="sticker sticker--mid-left"    alt="" aria-hidden="true">
+            <img src="assets/leaf_sage.png"        class="sticker sticker--mid-right"   alt="" aria-hidden="true">
+            <img src="assets/ranunculus_cream.png" class="sticker sticker--bottom-left" alt="" aria-hidden="true">
+            <img src="assets/dahlia_terracotta.png"class="sticker sticker--bottom-right"alt="" aria-hidden="true">
+
+            <div class="letter-content"
+                 contenteditable="true"
+                 spellcheck="true"
+                 data-placeholder="Write your words here...">I'm truly sorry for today. Things went bad really quickly. None of us wanted that. I know I messed up — I should have asked before saying I'm going out. I am sorry I didn't. It's my fault and I have been admitting it kb se, because I know I made a mistake.<br><br>I panicked when you asked subha kya plan hai and usi wakt dimag me aya and I just said going out raat ko. I understand that it was wrong from my side. Puchna chahiye tha. I am sorry.<br><br>I swear I meant it when you said you can observe for 2 weeks and I said I will do it. You went away today and I kept calling you because I wanted to fix it. It was clear that we are not on good terms. You kept saying that you are good and everything is fine — but I'm sorry, I couldn't believe that.<br><br>And tab se, instead of sleeping, I've been working on this because I wanna make it up to you. If you're naraz, I wanna show you that it matters to me and I want us to be good and I want to apologise.<br><br>If you were near me, I would've gotten you real flowers — but since you're far, I made custom flowers for you. You know I haven't slept and I'm barely functioning, but Bia, I'm putting effort into this because I don't like how we are right now.<br><br>You proved that we are not good right now and were lying by messaging me saying I hurt you. I know I did. And I hate myself for it. It's clear you are not okay. That's why I wanted to show you that you matter to me.<br><br>Please jhoot nahi bolo. Talk to me. Let's fix this. Please.<br><br><span class="letter-sign-off">I love you, my Bia ❤️</span></div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider reveal">
+        <span class="divider-line"></span>
+        <span class="divider-dot"></span>
+        <span class="divider-line"></span>
+    </div>
+
+    <!-- SECTION 3: Bouquet -->
+    <section class="bouquet-section reveal" id="bouquet">
+        <div class="bouquet-arrangement">
+            <img src="assets/leaf_sage.png" alt="" class="bouquet-piece bouquet-leaf bouquet-leaf--left" aria-hidden="true">
+            <img src="assets/leaf_sage.png" alt="" class="bouquet-piece bouquet-leaf bouquet-leaf--right" aria-hidden="true">
+            <img src="assets/ranunculus_cream.png" alt="" class="bouquet-piece bouquet-flower bouquet-flower--back-left" aria-hidden="true" loading="lazy">
+            <img src="assets/dahlia_terracotta.png" alt="" class="bouquet-piece bouquet-flower bouquet-flower--back-right" aria-hidden="true" loading="lazy">
+            <img src="assets/rose_hero.png" alt="" class="bouquet-piece bouquet-flower bouquet-flower--center" aria-hidden="true" loading="lazy">
+            <img src="assets/peony_blush.png" alt="" class="bouquet-piece bouquet-flower bouquet-flower--front-left" aria-hidden="true" loading="lazy">
+            <img src="assets/ranunculus_cream.png" alt="" class="bouquet-piece bouquet-flower bouquet-flower--front-right" aria-hidden="true" loading="lazy">
+        </div>
+    </section>
+
+    <footer class="page-footer">
+        <p>&hearts;</p>
+    </footer>
+
+    <script src="letter.js"></script>
+</body>
+</html>
